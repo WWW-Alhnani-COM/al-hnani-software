@@ -13,6 +13,7 @@ export default function Process() {
   const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start start", "end end"] });
   const visualY = useTransform(scrollYProgress, [0, 1], [35, -55]);
   const progress = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
+  const orbitY = useTransform(scrollYProgress, [0, 1], [-25, 45]);
 
   useMotionValueEvent(scrollYProgress, "change", (value) => {
     const next = Math.min(3, Math.floor(value * 4));
@@ -35,7 +36,7 @@ export default function Process() {
           <div className="process-stage">
             <div className="stage-visual">
               <motion.div className="stage-orbit orbit-one" style={{ y: visualY }} />
-              <motion.div className="stage-orbit orbit-two" style={{ y: useTransform(scrollYProgress, [0, 1], [-25, 45]) }} />
+              <motion.div className="stage-orbit orbit-two" style={{ y: orbitY }} />
               <div className="stage-grid" />
               <div className="stage-center">
                 <span className="stage-center-label mono">BUILD / 0{active + 1}</span>

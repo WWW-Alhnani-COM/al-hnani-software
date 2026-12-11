@@ -45,8 +45,8 @@ export default function Contact() {
           <label>نوع المشروع<select value={form.service} onChange={(event) => updateField("service", event.target.value)}><option>منصة ويب أو SaaS</option><option>تطبيق جوال</option><option>نظام ERP أو محاسبة</option><option>ذكاء اصطناعي وأتمتة</option><option>استشارة هندسية</option></select></label>
           <label>حدثنا عن مشروعك<textarea required minLength={12} rows={4} value={form.details} onChange={(event) => updateField("details", event.target.value)} placeholder="ما المشكلة التي تريد حلها؟ وما النتيجة التي تتطلع إليها؟" /></label>
           <button type="submit" className="button-primary form-submit">إرسال تفاصيل المشروع <Send size={16} /></button>
-          {sent && <p className="form-feedback" role="status"><CheckCircle2 size={16} /> تم تجهيز رسالة طلبك. أكمل الإرسال من تطبيق البريد.</p>}
-          <p className="form-note">سيتم فتح تطبيق البريد لديك لإرسال الطلب إلى فريقنا.</p>
+          {sent && <p className="form-feedback" role="status"><CheckCircle2 size={16} /> تم التحقق من البيانات محلياً. لم يُرسل الطلب بعد؛ يلزم تحديد قناة استقبال الطلبات.</p>}
+          <p className="form-note">نموذج الواجهة جاهز. ربط الإرسال الفعلي يتطلب اعتماد بريد الشركة أو واجهة API.</p>
         </form>
       </div>
     </section>

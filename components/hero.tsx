@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useMotionValue, useSpring } from "framer-motion";
-import { ArrowDownLeft, ArrowUpLeft, MoveUpLeft } from "lucide-react";
+import { ArrowUpLeft, MoveUpLeft } from "lucide-react";
 import { useRef, type PointerEvent } from "react";
 
 function MagneticLink() {
