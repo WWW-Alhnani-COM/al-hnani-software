@@ -23,9 +23,6 @@ export default function Contact() {
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const subject = encodeURIComponent(`طلب عرض سعر - ${form.service}`);
-    const body = encodeURIComponent(`الاسم: ${form.name}\nالبريد: ${form.email}\nالخدمة: ${form.service}\nتفاصيل المشروع:\n${form.details}`);
-    window.location.href = `mailto:hello@al-hnani.com?subject=${subject}&body=${body}`;
     setSent(true);
   }
 

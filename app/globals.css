@@ -12,8 +12,6 @@
   --emerald: #65d6a5;
   --emerald-deep: #174b3a;
   --amber: #d7ad6b;
-  --font-arabic: var(--font-arabic);
-  --font-mono: var(--font-mono);
 }
 
 * { box-sizing: border-box; }
